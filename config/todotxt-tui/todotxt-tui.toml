@@ -10,6 +10,7 @@ delete_final_date = false
 set_final_date = "OnlyMissing"
 set_created_date = true
 todo_path = "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt"
+archive_path = "/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt"
 file_watcher = true
 save_policy = "OnChange"
 border_type = "Rounded"

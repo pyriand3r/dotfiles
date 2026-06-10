@@ -295,3 +295,166 @@
 2026-02-13T10:00:21.052297+01:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: None
 2026-02-13T10:00:21.060177+01:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
 2026-02-13T10:08:01.963520+01:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-02-19T10:04:22.019736+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-19T10:04:22.020540+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-19T10:04:22.020564+01:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: None
+2026-02-19T10:04:22.038411+01:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-02-19T10:06:11.831618+01:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-02-19T10:07:44.653428+01:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-02-19T10:08:20.546683+01:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-02-20T16:46:06.184277+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-20T16:46:06.184691+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-20T16:46:06.184700+01:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: None
+2026-02-20T16:46:06.190552+01:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-02-20T16:49:06.535102+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-20T16:49:06.535242+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-20T16:49:06.535264+01:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-02-20T16:49:06.537610+01:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-02-20T16:49:06.537623+01:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-02-20T16:49:27.051597+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-20T16:49:27.052468+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-20T16:49:27.052480+01:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-02-20T16:49:27.056481+01:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-02-20T16:49:27.056688+01:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-02-20T16:49:39.967539+01:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 19.
+2026-02-20T16:49:39.969815+01:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-02-20T17:07:51.139054+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-20T17:07:51.139853+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-20T17:07:51.139865+01:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-02-20T17:07:51.143515+01:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-02-20T17:07:51.143802+01:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-02-24T09:36:44.899176+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-24T09:36:44.900056+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-24T09:36:44.900071+01:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-02-24T09:36:44.908073+01:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-02-24T09:36:44.908111+01:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-02-24T09:37:46.967613+01:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-02-24T12:12:50.141720+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-24T12:12:50.142157+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-02-24T12:12:50.142165+01:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-02-24T12:12:50.148525+01:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-02-24T12:12:50.148555+01:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-02-24T12:13:40.921463+01:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-02-24T12:14:31.715807+01:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-02-24T12:14:56.927649+01:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-03-05T08:41:30.630331+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-03-05T08:41:30.631132+01:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-03-05T08:41:30.631160+01:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-03-05T08:41:30.642737+01:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-03-05T08:41:30.642829+01:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-03-05T08:42:29.416473+01:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-03-05T09:05:06.245786+01:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-07T11:34:13.090881+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-07T11:34:13.091805+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-07T11:34:13.091842+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-07T11:34:13.103783+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-07T11:34:13.103989+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-07T11:35:32.868910+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-07T11:36:25.103610+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-07T11:36:54.103511+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-07T17:37:53.775656+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-07T17:37:53.776032+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-07T17:37:53.776051+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-07T17:37:53.778924+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-07T17:37:53.778946+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-07T17:38:31.150999+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 31.
+2026-04-07T17:38:31.155103+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-07T17:43:56.345172+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 6.
+2026-04-07T17:43:56.351091+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-13T15:38:22.082662+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-13T15:38:22.083585+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-13T15:38:22.083621+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-13T15:38:22.096714+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-13T15:38:22.096837+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-13T15:49:43.863510+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-04-13T15:49:43.868096+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-13T15:49:54.269220+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-13T15:49:54.269372+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-13T15:49:54.269383+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-13T15:49:54.271266+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-13T15:49:54.271304+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-13T15:50:34.262867+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-13T15:50:34.263568+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-13T15:50:34.263602+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-13T15:50:34.267483+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-13T15:50:34.267800+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-13T15:52:35.570085+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-13T15:52:35.570845+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-13T15:52:35.570866+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-13T15:52:35.575058+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-13T15:52:35.575381+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-13T15:58:45.591368+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 27.
+2026-04-13T15:58:45.596401+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-13T15:58:52.472497+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 27.
+2026-04-13T15:58:52.477272+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-13T16:55:31.314121+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 29.
+2026-04-13T16:55:31.374013+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T08:50:49.354704+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-14T08:50:49.355104+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-14T08:50:49.355119+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-14T08:50:49.363998+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-14T08:50:49.364037+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T08:51:00.409023+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-04-14T08:51:00.414068+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T08:51:20.049656+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-04-14T08:51:20.053731+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T08:52:37.278996+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T08:52:51.656118+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T08:53:09.485702+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T08:55:38.005112+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-14T08:55:38.005448+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-14T08:55:38.005470+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-14T08:55:38.007670+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-14T08:55:38.007691+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T08:57:47.150678+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-04-14T08:57:47.153319+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T09:02:50.018741+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-04-14T09:02:50.024799+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T09:07:46.944505+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-04-14T09:07:46.949131+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T09:18:25.248794+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 2.
+2026-04-14T09:18:25.251858+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T09:20:04.925861+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-04-14T09:20:04.929758+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T10:28:30.461670+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T14:17:21.770302+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-04-14T14:17:21.774500+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T14:17:23.788002+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-04-14T14:17:23.790054+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T14:17:27.867826+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-04-14T14:17:27.870296+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T14:17:36.045833+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-04-14T14:17:36.048426+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-14T14:17:38.506601+02:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-04-14T14:17:38.508710+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-15T11:06:50.125145+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-15T11:06:50.126490+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-15T11:06:50.126512+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-15T11:06:50.129583+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-15T11:06:50.129601+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-15T11:10:19.222275+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-15T11:10:19.222603+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-15T11:10:19.222631+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-15T11:10:19.224667+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-15T11:10:19.224692+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-16T08:58:01.245938+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-16T08:58:01.246537+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-16T08:58:01.246553+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-16T08:58:01.249888+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-16T08:58:01.249913+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-16T09:14:21.070593+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-16T09:14:21.071340+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-16T09:14:21.071362+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-16T09:14:21.073887+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-16T09:14:21.073919+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-16T09:14:41.699517+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-16T09:14:41.699822+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-16T09:14:41.699837+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-16T09:14:41.702147+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-16T09:14:41.702163+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-16T09:15:09.020205+02:00 [INFO] todotxt_tui::file_worker: Saving todo task to /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt and/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt
+2026-04-27T11:17:44.101599+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-27T11:17:44.102324+02:00 [ERROR] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(Rgb(247, 227, 145))), fg: Some(Color(Rgb(0, 0, 0))), modifier: None }
+2026-04-27T11:17:44.102348+02:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/Users/gkrebs/sync/obsidian/work/todo/todo.todotxt", archive: Some("/Users/gkrebs/sync/obsidian/work/todo/archive.todotxt")
+2026-04-27T11:17:44.111260+02:00 [INFO] todotxt_tui::file_worker: Load tasks from file /Users/gkrebs/sync/obsidian/work/todo/todo.todotxt
+2026-04-27T11:17:44.111307+02:00 [INFO] todotxt_tui::file_worker: Load tasks from achive file /Users/gkrebs/sync/obsidian/work/todo/archive.todotxt

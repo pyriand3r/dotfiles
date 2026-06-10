@@ -9,5 +9,5 @@ sketchybar -m --add item tunnelblick right \
         icon.padding_left=7 \
         icon.padding_right=1 \
         click_script="$PLUGIN_SHARED_DIR/tunnelblick.sh gkrebs" \
-        script="$PLUGIN_SHARED_DIR/tunnelblick-check.sh gkrebs"
+        script="$PLUGIN_SHARED_DIR/tunnelblick.sh gkrebs true"
 }

@@ -50,15 +50,26 @@ for sid in $(aerospace list-workspaces --all); do
 done
 
 sketchybar --add event spotify_change $SPOTIFY_EVENT \
-    --add item spotify e \
-    --set spotify \
+    --add item spotify-icon q \
+    --set spotify-icon \
     icon= \
     icon.y_offset=1 \
     icon.font="$FONT_FACE:Bold:20.0" \
     label.drawing=off \
-    label.padding_left=3 \
+    background.drawing=off \
     script="$PLUGIN_DIR/spotify.sh" \
-    --subscribe spotify spotify_change mouse.clicked
+    --subscribe spotify-icon spotify_change mouse.clicked \
+    --add item spotify-label q \
+    --set spotify-label \
+    label.drawing=off \
+    background.drawing=off \
+    --add bracket spotify spotify-icon spotify-label \
+    --set spotify \
+    background.color=0x66494d64 \
+    background.corner_radius=5 \
+    background.padding_right=5 \
+    background.height=26 \
+
 
 #sketchybar --add item current_space left \
 #    --set current_space \
@@ -116,11 +127,11 @@ sketchybar --add event spotify_change $SPOTIFY_EVENT \
 #    script="$PLUGIN_SHARED_DIR/weather.sh" \
 #    --subscribe weather system_woke
 
-sketchybar --add bracket front_app_bracket \
-    front_app \
-    front_app.separator \
-    front_app.name \
-    --subscribe front_app front_app_switched
+#sketchybar --add bracket front_app_bracket \
+#    front_app \
+#    front_app.separator \
+#    front_app.name \
+#    --subscribe front_app front_app_switched
 
 sketchybar --add item clock right \
     --set clock \
@@ -159,7 +170,7 @@ sketchybar -m --add item tunnelblick right \
         icon.padding_left=7 \
         icon.padding_right=1 \
         click_script="$PLUGIN_SHARED_DIR/tunnelblick.sh gkrebs" \
-        script="$PLUGIN_SHARED_DIR/tunnelblick-check.sh gkrebs"
+        script="$PLUGIN_SHARED_DIR/tunnelblick.sh gkrebs true"
 
 sketchybar -m --add item flow right \
     --set flow \
@@ -168,6 +179,23 @@ sketchybar -m --add item flow right \
         label.padding_right=6 \
         click_script="$PLUGIN_SHARED_DIR/flow-click.sh" \
         script="$PLUGIN_SHARED_DIR/flow.sh"
+
+# Bar 2: 7-day limit (optional, enable with SHOW_7D_BAR=true in .env)
+sketchybar --add item claude.7d right \
+           --set claude.7d \
+                 update_freq=0 \
+                 label.font="JetBrainsMono Nerd Font:Bold:12.0" \
+                 label.padding_left=-5 \
+                 label.padding_right=6
+
+# Bar 1: 5h limit (always shown by default)
+sketchybar --add item claude.5h right \
+           --set claude.5h \
+                 update_freq=120 \
+                 script="${PLUGIN_SHARED_DIR}/claude-usage/plugin.sh" \
+                 label.font="JetBrainsMono Nerd Font:Bold:12.0" \
+                 label.padding_left=-5 \
+                 label.padding_right=6
 
 # 
 # osascript -e 'quit app "Rectangle"'
