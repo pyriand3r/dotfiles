@@ -4,7 +4,12 @@ NAME="$1"
 CHECK="$2"
 
 if test "$CHECK" = "true"; then
-  status=( $( osascript -e 'tell application "Tunnelblick" to get state of first configuration where name = "'$NAME'"' ) )
+  # Don't query via osascript when Tunnelblick isn't running: it would launch the app.
+  if pgrep -x Tunnelblick > /dev/null; then
+    status=( $( osascript -e 'tell application "Tunnelblick" to get state of first configuration where name = "'$NAME'"' 2>/dev/null ) )
+  else
+    status=EXITING
+  fi
 else
   status=( $(osascript <<EOF
 tell application "Tunnelblick"
@@ -31,7 +36,7 @@ fi
 background=0xffa6da95
 color=0xff24273a
 
-if test "$status" = "EXITING"; then
+if test "$status" != "CONNECTED"; then
   background=0x66494d64
   color=0xff959595
 fi
