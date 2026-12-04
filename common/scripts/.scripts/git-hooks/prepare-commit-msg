@@ -1,0 +1,34 @@
+#!/bin/sh
+# prepare-commit-msg -- prefix the commit message with the current branch name
+# when the branch carries an issue reference (contains '#'), e.g. "bug/#1234 ".
+# Installed globally via core.hooksPath (see install.sh). Chains to the
+# repository-local hook afterwards so husky & co. keep working.
+
+msg_file=$1
+source=$2
+
+prefix_branch() {
+  case "$source" in
+    merge|squash|commit) return 0 ;;        # merge, squash, --amend/-c/-C: leave untouched
+  esac
+  branch=$(git symbolic-ref --short -q HEAD) || return 0   # detached HEAD
+  case "$branch" in
+    *'#'*) ;;
+    *) return 0 ;;                           # no issue reference -> no prefix
+  esac
+  first=$(sed -n '/^[^#]/{p;q;}' "$msg_file")   # first non-comment line ("" if none)
+  case "$first" in
+    "$branch"*) return 0 ;;                  # already prefixed (e.g. via gcm)
+    'fixup! '*|'squash! '*|'amend! '*) return 0 ;;   # keep autosquash markers intact
+  esac
+  tmp=$(mktemp) || return 0
+  { printf '%s ' "$branch"; cat "$msg_file"; } > "$tmp" && cat "$tmp" > "$msg_file"
+  rm -f "$tmp"
+}
+
+prefix_branch
+
+local_hook="$(git rev-parse --git-common-dir)/hooks/prepare-commit-msg"
+if [ -x "$local_hook" ]; then
+  exec "$local_hook" "$@"
+fi

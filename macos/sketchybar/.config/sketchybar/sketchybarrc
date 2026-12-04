@@ -1,0 +1,42 @@
+#!/usr/bin/env zsh
+
+CONFIG_DIR="$HOME/.config/sketchybar"
+PLUGIN_DIR="$CONFIG_DIR/plugins"
+ITEM_DIR="$CONFIG_DIR/items"
+
+FONT_FACE="JetBrainsMono Nerd Font"
+
+source "$CONFIG_DIR/colors.sh"
+
+sketchybar --bar \
+    height=40 \
+    color=$TRANSPARENT \
+    margin=0 \
+    sticky=on \
+    padding_left=6 \
+    padding_right=6 \
+    notch_width=222 \
+    display=all
+
+sketchybar --default \
+    background.color=$BG \
+    background.corner_radius=5 \
+    background.padding_right=5 \
+    background.height=26 \
+    icon.font="$FONT_FACE:Medium:15.0" \
+    icon.padding_left=5 \
+    icon.padding_right=5 \
+    label.font="$FONT_FACE:Medium:12.0" \
+    label.color=$TEXT \
+    label.y_offset=0 \
+    label.padding_left=0 \
+    label.padding_right=5
+
+# Order matters: left items fill left to right, right items right to left.
+for item in aerospace spotify clock battery volume dark-mode-switcher tunnelblick flow claude-usage; do
+    source "$ITEM_DIR/$item.sh"
+done
+
+##### Finalizing Setup #####
+sketchybar --update
+sketchybar --trigger space_change

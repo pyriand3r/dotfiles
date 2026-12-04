@@ -1,0 +1,109 @@
+# Install with: brew bundle --file=macos/Brewfile
+
+# --- taps ---
+tap "asmvik/formulae"
+tap "can1357/tap"
+tap "felixkratz/formulae"
+tap "jackielii/tap"
+tap "lcharvol/tap"
+tap "mutagen-io/mutagen"
+tap "nikitabobko/tap"
+tap "strayer/tap"
+
+# --- formulae ---
+brew "stow"
+brew "jq"
+brew "mas"
+brew "neovim"
+# used by zsh/.zshrc.platform
+brew "grep"
+brew "nvm"
+brew "thefuck"
+
+# dev
+brew "go"
+brew "rustup"
+brew "uv"
+brew "pnpm"
+brew "protobuf"
+brew "grpcurl"
+brew "can1357/tap/omp"
+brew "mutagen-io/mutagen/mutagen"
+brew "rtk"
+
+# shell and tools
+brew "ripgrep"
+brew "yq"
+brew "tmux"
+brew "tpm"
+brew "restic"
+brew "nmap"
+brew "ffmpeg"
+brew "a2ps"
+brew "gource"
+brew "midnight-commander"
+brew "docker-credential-helper"
+
+# macOS desktop (SketchyBar from strayer/tap carries the macOS 27 menu bar click fix,
+# switch back to felixkratz/formulae once it is released there)
+brew "strayer/tap/sketchybar"
+brew "felixkratz/formulae/borders"
+
+# --- casks ---
+cask "warp"
+cask "spotify"
+cask "docker-desktop"
+cask "obsidian"
+cask "resilio-sync"
+cask "sf-symbols"
+cask "uhk-agent"
+cask "calibre"
+cask "gimp"
+cask "jdownloader"
+cask "unified-remote"
+cask "libreoffice"
+cask "fork"
+cask "figma"
+
+
+# browsers
+cask "brave-browser"
+cask "thebrowsercompany-dia"
+
+# dev and admin
+cask "jetbrains-toolbox"
+cask "balenaetcher"
+
+# AI and editors
+cask "claude"
+cask "claude-code"
+cask "lm-studio"
+cask "paseo"
+cask "voiden"
+cask "zed"
+
+# menu bar and window management
+cask "nikitabobko/tap/aerospace"
+cask "raycast"
+cask "maccy"
+cask "mac-mouse-fix"
+
+# misc
+cask "inkscape"
+cask "vlc"
+cask "android-file-transfer"
+
+# fonts
+cask "font-jetbrains-mono-nerd-font"
+cask "font-powerline-symbols"
+cask "font-jetbrains-mono"
+cask "font-monaspace"
+
+# --- Mac App Store ---
+mas "Xmind", id: 1327661892
+mas "Xnip", id: 1221250572
+mas "Flow", id: 1423210932
+mas "Amphetamine", id: 937984704
+mas "The Unarchiver", id: 425424353
+mas "Screen Cursor", id: 1577211880
+mas "ScreenBrush", id: 1233965871

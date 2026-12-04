@@ -1,0 +1,23 @@
+# macOS-specific zsh config, sourced from common/zsh/.zshrc before oh-my-zsh.
+
+# Docker CLI completions (must be on fpath before oh-my-zsh runs compinit)
+fpath=("$HOME/.docker/completions" $fpath)
+
+# GNU grep
+PATH="/opt/homebrew/opt/grep/libexec/gnubin:$PATH"
+
+# nvm (lazy): put newest installed node on PATH, load nvm only when `nvm` is called
+export NVM_DIR="$HOME/.nvm"
+_nvm_node_bins=($NVM_DIR/versions/node/v*/bin(N-/On))
+[ -n "$_nvm_node_bins" ] && PATH="${_nvm_node_bins[1]}:$PATH"
+unset _nvm_node_bins
+nvm() {
+  unfunction nvm
+  [ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"
+  [ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"
+  nvm "$@"
+}
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:$HOME/.lmstudio/bin"
+# End of LM Studio CLI section
