@@ -81,6 +81,18 @@ plugins=(git)
 
 source $ZSH/oh-my-zsh.sh
 
+# Prompt: full path (%~) instead of the theme's last dir (%c), plus git line
+# stats (+added -deleted vs HEAD, staged and unstaged), like Warp's prompt chips.
+_git_line_stats() {
+  local stat out
+  stat=$(git diff --shortstat HEAD 2>/dev/null) || return
+  [[ $stat =~ '([0-9]+) insertion' ]] && out+="%F{${catppuccin_green:-green}}+$match[1]%f "
+  [[ $stat =~ '([0-9]+) deletion' ]] && out+="%F{${catppuccin_red:-red}}-$match[1]%f "
+  print -rn -- "$out"
+}
+PROMPT=${PROMPT/'%c'/'%~'}
+PROMPT+='$(_git_line_stats)'
+
 # User configuration
 
 # export MANPATH="/usr/local/man:$MANPATH"
