@@ -1,0 +1,14 @@
+#!/bin/sh
+# Copies stdin to the system clipboard. Used as zellij's copy_command, which
+# runs without a shell, so the platform choice has to live in a script.
+if command -v pbcopy >/dev/null 2>&1; then
+    exec pbcopy
+elif [ -n "$WAYLAND_DISPLAY" ] && command -v wl-copy >/dev/null 2>&1; then
+    exec wl-copy
+elif command -v xclip >/dev/null 2>&1; then
+    exec xclip -selection clipboard
+elif command -v xsel >/dev/null 2>&1; then
+    exec xsel --clipboard --input
+fi
+echo "zellij-copy: no clipboard tool found (pbcopy, wl-copy, xclip, xsel)" >&2
+exit 1

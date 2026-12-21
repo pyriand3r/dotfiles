@@ -3,3 +3,6 @@
 *.log
 .env
 target/
+# zellij: plugin binaries (built/downloaded separately) and zellij's own config backup
+common/zellij/.config/zellij/plugins/
+common/zellij/.config/zellij/*.bak

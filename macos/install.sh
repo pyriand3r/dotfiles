@@ -51,14 +51,24 @@ defaults write com.microsoft.VSCode ApplePressAndHoldEnabled -bool false
 
 # Config files via stow (each package mirrors the path relative to $HOME)
 echo "Planting Configuration Files..."
-mkdir -p ~/.config
-stow -d "$REPO/common" -t ~ nvim tmux zsh todotxt-tui
+# ~/.local/bin must exist, otherwise stow links all of ~/.local into the repo
+mkdir -p ~/.config ~/.local/bin
+stow -d "$REPO/common" -t ~ nvim tmux zsh todotxt-tui zellij
 stow -d "$REPO/macos" -t ~ aerospace borders sketchybar zsh
 # scripts exist in both trees and share ~/.scripts, so link file by file
 stow --no-folding -d "$REPO/common" -t ~ scripts
 stow --no-folding -d "$REPO/macos" -t ~ scripts
 
 git config --global core.hooksPath "$HOME/.scripts/git-hooks"
+
+# Terminal.app profiles (colors, font, Option key mappings for zellij);
+# opening a .terminal file imports the profile and opens a window with it
+echo "Importing Terminal.app profiles..."
+for profile in "$REPO"/macos/terminal/*.terminal; do
+    open "$profile"
+done
+defaults write com.apple.Terminal "Default Window Settings" -string "catppuccin-macchiato"
+defaults write com.apple.Terminal "Startup Window Settings" -string "catppuccin-macchiato"
 
 # AeroSpace starts sketchybar and borders itself (after-startup-command)
 echo "Starting AeroSpace (grant permissions)..."
