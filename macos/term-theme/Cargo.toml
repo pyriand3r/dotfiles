@@ -1,0 +1,12 @@
+[package]
+name = "term-theme"
+version = "0.1.0"
+edition = "2021"
+description = "Switch the macOS Terminal.app profile with the system light/dark appearance"
+publish = false
+
+[dependencies]
+
+[profile.release]
+strip = true
+lto = true

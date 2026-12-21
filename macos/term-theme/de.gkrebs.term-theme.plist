@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>Label</key><string>de.gkrebs.term-theme</string>
+<key>ProgramArguments</key><array>
+<string>__HOME__/.local/bin/term-theme</string>
+<string>--light</string><string>catppuccin-latte</string>
+<string>--dark</string><string>catppuccin-macchiato</string>
+</array>
+<key>RunAtLoad</key><true/>
+<key>KeepAlive</key><true/>
+<key>StandardOutPath</key><string>__HOME__/Library/Logs/term-theme.log</string>
+<key>StandardErrorPath</key><string>__HOME__/Library/Logs/term-theme.log</string>
+</dict></plist>
