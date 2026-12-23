@@ -1,6 +1,10 @@
 # Reference: https://github.com/i3/i3/blob/next/etc/config
 config-version = 2
 
+# config-version 2 no longer infers these from the key bindings.
+# Sketchybar creates one item per listed workspace.
+persistent-workspaces = ['1', '2', '3', '4', '5', '6', '7', '8']
+
 # Run Sketchybar together with AeroSpace
 # sketchbar has a built-in detection of already running process,
 # so it won't be run twice on AeroSpace restart
