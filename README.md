@@ -33,7 +33,7 @@ linux/      geplant: ein Ordner pro Distribution und Window-Manager
 ## macOS einrichten
 
 ```bash
-git clone git@github.com:pyriand3r/dotfiles-mac.git ~/projects/dotfiles
+git clone git@github.com:pyriand3r/dotfiles.git ~/projects/dotfiles
 cd ~/projects/dotfiles
 macos/install.sh
 ```
