@@ -6,6 +6,7 @@ Dotfiles verwaltet mit [GNU Stow](https://www.gnu.org/software/stow/). Jeder Pak
 
 ```
 common/     plattformunabhängig
+  ghostty/    Ghostty-Konfiguration (-> ~/.config/ghostty)
   nvim/       Neovim (Kickstart), -> ~/.config/nvim
   tmux/       .tmux.conf (oh-my-tmux) + .tmux.conf.local
   zsh/        .zshrc, lädt ~/.zshrc.platform und ~/.zshrc.local
@@ -49,6 +50,18 @@ stow --no-folding -d common -t ~ scripts
 stow --no-folding -d macos  -t ~ scripts
 ```
 
+## Linux: Ghostty und Zellij
+
+Noch ohne Installationsscript. Benötigt: `ghostty`, `zellij`, `stow`, die Schrift Monaspace Argon und für das Kopieren `wl-clipboard` (Wayland) bzw. `xclip`/`xsel` (X11).
+
+```bash
+# ~/.local/bin muss existieren, sonst verlinkt stow ganz ~/.local ins Repo
+mkdir -p ~/.config ~/.local/bin
+stow -d common -t ~ ghostty zellij
+```
+
+`zellij-copy` landet in `~/.local/bin`; die `.zshrc` aus `common/zsh` nimmt den Ordner in den `PATH` auf. Die `macos-*`-Optionen in der Ghostty-Konfiguration ignoriert Linux.
+
 ## Lokale Konfiguration
 
 Nicht im Repo, wird von `.zshrc` am Ende geladen:
@@ -61,6 +74,7 @@ Nicht im Repo, wird von `.zshrc` am Ende geladen:
 - **Sketchybar und macOS 27:** Bei ausgeblendeter Menüleiste fängt `MenuBarAgent` Klicks auf die Bar ab ([SketchyBar #852](https://github.com/FelixKratz/SketchyBar/issues/852), Fix in [#892](https://github.com/FelixKratz/SketchyBar/pull/892)). Die Brewfile nutzt bis zum Release `strayer/tap/sketchybar`, danach zurück auf `felixkratz/formulae`.
 - **Brewfile:** Eintrag für Eintrag mit `brew bundle dump` abgleichen. `brew bundle cleanup` würde alles deinstallieren, was nicht in der Datei steht.
 - **Dia:** Per Hand installiert, danach einmal `brew install --cask --adopt thebrowsercompany-dia`.
+- **Ghostty:** Ebenso bei einer bereits per Hand installierten App: `brew install --cask --adopt ghostty`.
 - **hugefn:** Nicht Teil von `install.sh`, weil es Rust und Systemfreigaben braucht. Anleitung in `macos/hugefn/README.md`.
 - **term-theme:** Nicht Teil von `install.sh`, weil es Rust und eine Automation-Freigabe braucht. Anleitung in `macos/term-theme/README.md`.
 - **Terminal.app-Profile:** Die Profile legen ⌥⇧N, ⌥⇧H/J/K/L, ⌥F und ⌥H/J/K als Alt-Tasten für Zellij fest, ⌥N (`~`) und ⌥L (`@`) bleiben frei. Die Dateien sind binäre Plists, weil die Tastenbelegungen ESC-Zeichen enthalten, die in XML ungültig sind. Nach Änderungen in Terminal.app neu exportieren: `p=catppuccin-macchiato; /usr/libexec/PlistBuddy -x -c "Print ':Window Settings:$p'" ~/Library/Preferences/com.apple.Terminal.plist > macos/terminal/$p.terminal && plutil -convert binary1 macos/terminal/$p.terminal` (für `catppuccin-latte` entsprechend).

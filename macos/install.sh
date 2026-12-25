@@ -53,7 +53,7 @@ defaults write com.microsoft.VSCode ApplePressAndHoldEnabled -bool false
 echo "Planting Configuration Files..."
 # ~/.local/bin must exist, otherwise stow links all of ~/.local into the repo
 mkdir -p ~/.config ~/.local/bin
-stow -d "$REPO/common" -t ~ nvim tmux zsh todotxt-tui zellij
+stow -d "$REPO/common" -t ~ ghostty nvim tmux zsh todotxt-tui zellij
 stow -d "$REPO/macos" -t ~ aerospace borders sketchybar zsh
 # scripts exist in both trees and share ~/.scripts, so link file by file
 stow --no-folding -d "$REPO/common" -t ~ scripts

@@ -168,7 +168,7 @@ extract () {
 #   sleep 10; alert
 alias alert='notify-send --urgency=low -i "$([ $? = 0 ] && echo terminal || echo error)" "$(history|tail -n1|sed -e '\''s/^\s*[0-9]\+\s*//;s/[;&|]\s*alert$//'\'')"'
 
-export PATH="$PATH:$HOME/.cargo/bin:$HOME/go/bin"
+export PATH="$PATH:$HOME/.local/bin:$HOME/.cargo/bin:$HOME/go/bin"
 
 # Machine-local, untracked: secrets (tokens) and per-host overrides
 [ -r "$HOME/.zshrc.local" ] && . "$HOME/.zshrc.local"

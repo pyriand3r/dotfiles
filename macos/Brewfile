@@ -51,6 +51,7 @@ brew "strayer/tap/sketchybar"
 brew "felixkratz/formulae/borders"
 
 # --- casks ---
+cask "ghostty"
 cask "warp"
 cask "spotify"
 cask "docker-desktop"
