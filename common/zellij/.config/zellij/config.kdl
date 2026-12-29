@@ -167,7 +167,7 @@ pane_frame_style "full"
 // copy_command "pbcopy"                     // osx
 // 
 // copy_command "pbcopy"
-// Terminal.app ignores OSC 52, the default copy path, so copy via a script
+// Not every terminal supports OSC 52, the default copy path, so copy via a script
 // (~/.local/bin/zellij-copy) that picks pbcopy, wl-copy, xclip or xsel
 copy_command "zellij-copy"
  

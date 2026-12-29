@@ -23,6 +23,9 @@ brew "thefuck"
 # dev
 brew "go"
 brew "rustup"
+brew "dart-sdk"
+brew "fvm"
+brew "hugo"
 brew "uv"
 brew "pnpm"
 brew "protobuf"
@@ -66,6 +69,9 @@ cask "unified-remote"
 cask "libreoffice"
 cask "fork"
 cask "figma"
+cask "anki"
+cask "bambu-studio"
+cask "the-unarchiver"
 
 
 # browsers
@@ -74,7 +80,8 @@ cask "thebrowsercompany-dia"
 
 # dev and admin
 cask "jetbrains-toolbox"
-cask "balenaetcher"
+cask "etcher"
+cask "flutter"
 
 # AI and editors
 cask "claude"
@@ -102,10 +109,8 @@ cask "font-jetbrains-mono"
 cask "font-monaspace"
 
 # --- Mac App Store ---
-mas "Xmind", id: 1327661892
 mas "Xnip", id: 1221250572
 mas "Flow", id: 1423210932
 mas "Amphetamine", id: 937984704
-mas "The Unarchiver", id: 425424353
 mas "Screen Cursor", id: 1577211880
 mas "ScreenBrush", id: 1233965871

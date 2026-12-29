@@ -3,6 +3,9 @@
 # Docker CLI completions (must be on fpath before oh-my-zsh runs compinit)
 fpath=("$HOME/.docker/completions" $fpath)
 
+# rustup is keg-only: cargo, rustc & co. live in its own bin directory
+PATH="/opt/homebrew/opt/rustup/bin:$PATH"
+
 # GNU grep
 PATH="/opt/homebrew/opt/grep/libexec/gnubin:$PATH"
 

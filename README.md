@@ -23,8 +23,6 @@ macos/      nur macOS
   zsh/        .zshrc.platform (Brew-Pfade, nvm, Docker-Completions)
   scripts/    ip_address.sh
   hugefn/     Rust-Dienst für die Zusatztasten des ELECOM HUGE (eigene README)
-  term-theme/ Rust-Dienst: Terminal.app-Profil folgt Hell/Dunkel-Modus (eigene README)
-  terminal/   Terminal.app-Profile catppuccin-latte/-macchiato (.terminal, Import über install.sh)
   warp/       warp.scpt
   keyboard/   Tastaturlayout „German, no dead keys"
 linux/      geplant: ein Ordner pro Distribution und Window-Manager
@@ -38,7 +36,7 @@ cd ~/projects/dotfiles
 macos/install.sh
 ```
 
-Das Script installiert Xcode-CLI-Tools und Homebrew, führt `brew bundle` über `macos/Brewfile` aus, kopiert das Tastaturlayout, setzt die `defaults`, verlinkt alle Pakete per Stow, aktiviert die globalen Git-Hooks (`core.hooksPath`) und startet AeroSpace. AeroSpace startet seinerseits Sketchybar und Borders.
+Das Script installiert Xcode-CLI-Tools und Homebrew, führt `brew bundle` über `macos/Brewfile` aus, kopiert das Tastaturlayout, setzt die `defaults`, installiert oh-my-zsh samt Catppuccin-Theme, verlinkt alle Pakete per Stow, aktiviert die globalen Git-Hooks (`core.hooksPath`) und startet AeroSpace. AeroSpace startet seinerseits Sketchybar und Borders.
 
 Einzelne Pakete verlinken:
 
@@ -76,7 +74,5 @@ Nicht im Repo, wird von `.zshrc` am Ende geladen:
 - **Dia:** Per Hand installiert, danach einmal `brew install --cask --adopt thebrowsercompany-dia`.
 - **Ghostty:** Ebenso bei einer bereits per Hand installierten App: `brew install --cask --adopt ghostty`.
 - **hugefn:** Nicht Teil von `install.sh`, weil es Rust und Systemfreigaben braucht. Anleitung in `macos/hugefn/README.md`.
-- **term-theme:** Nicht Teil von `install.sh`, weil es Rust und eine Automation-Freigabe braucht. Anleitung in `macos/term-theme/README.md`.
-- **Terminal.app-Profile:** Die Profile legen ⌥⇧N, ⌥⇧H/J/K/L, ⌥F und ⌥H/J/K als Alt-Tasten für Zellij fest, ⌥N (`~`) und ⌥L (`@`) bleiben frei. Die Dateien sind binäre Plists, weil die Tastenbelegungen ESC-Zeichen enthalten, die in XML ungültig sind. Nach Änderungen in Terminal.app neu exportieren: `p=catppuccin-macchiato; /usr/libexec/PlistBuddy -x -c "Print ':Window Settings:$p'" ~/Library/Preferences/com.apple.Terminal.plist > macos/terminal/$p.terminal && plutil -convert binary1 macos/terminal/$p.terminal` (für `catppuccin-latte` entsprechend).
 - **Zellij-Kopieren:** `copy_command` ruft `zellij-copy` auf, das `pbcopy`, `wl-copy`, `xclip` oder `xsel` nutzt. Unter Linux muss eines davon installiert sein.
 - **Zellij-Plugins:** `plugins/*.wasm` sind nicht im Repo. Die Layouts `sidebar*.kdl` und `tabby-zj.kdl` brauchen `zellij-sidebar.wasm` bzw. `tabby-zj.wasm` in `~/.config/zellij/plugins/`.
