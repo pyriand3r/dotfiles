@@ -25,7 +25,12 @@ macos/      nur macOS
   hugefn/     Rust-Dienst für die Zusatztasten des ELECOM HUGE (eigene README)
   warp/       warp.scpt
   keyboard/   Tastaturlayout „German, no dead keys"
-linux/      geplant: ein Ordner pro Distribution und Window-Manager
+linux/      ein Ordner pro Distribution
+  cachyos/
+    install.sh  Gesamtinstallation (pacman, udev-Regel, Stow)
+    hyprland/   Hyprland (Lua) + Hyprsunset, Skripte screenshot und toggle-layout (-> ~/.local/bin)
+    zsh/        .zshrc.platform (oh-my-zsh-Pfad, PATH, SSH-Agent)
+    udev/       hwdb-Regel für den ELECOM HUGE (nach /etc, braucht root, kein Stow-Paket)
 ```
 
 ## macOS einrichten
@@ -48,9 +53,23 @@ stow --no-folding -d common -t ~ scripts
 stow --no-folding -d macos  -t ~ scripts
 ```
 
+## CachyOS einrichten
+
+```bash
+git clone <remote> ~/projects/dotfiles
+cd ~/projects/dotfiles
+linux/cachyos/install.sh
+```
+
+Das Script installiert Pakete per `yay` (Repo und AUR, auf CachyOS vorinstalliert), klont das oh-my-zsh-Theme `catppuccin` nach `~/.oh-my-zsh/custom/themes`, legt die udev-Regel an, verlinkt `common/` (nvim, tmux, zsh, scripts) und `linux/cachyos/` (zsh, hyprland) per Stow und aktiviert die globalen Git-Hooks. Vorhandene Dateien wie `~/.zshrc` oder `~/.config/hypr/hyprland.lua` blockieren Stow und müssen vorher gesichert und entfernt werden.
+
+`todotxt-tui` ist für Linux nicht verlinkt, die Pfade in der Config zeigen auf `/Users/gkrebs`.
+
+`hyprland.lua` lädt die Noctalia-Konfiguration per `require("noctalia")` aus `noctalia.lua`. Die Datei liegt im Repo.
+
 ## Linux: Ghostty und Zellij
 
-Noch ohne Installationsscript. Benötigt: `ghostty`, `zellij`, `stow`, die Schrift Monaspace Argon und für das Kopieren `wl-clipboard` (Wayland) bzw. `xclip`/`xsel` (X11).
+Nicht Teil von `linux/cachyos/install.sh`. Benötigt: `ghostty`, `zellij`, `stow`, die Schrift Monaspace Argon und für das Kopieren `wl-clipboard` (Wayland) bzw. `xclip`/`xsel` (X11).
 
 ```bash
 # ~/.local/bin muss existieren, sonst verlinkt stow ganz ~/.local ins Repo

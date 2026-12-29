@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Screenshot + Annotation ueber den Noctalia-Image-Annotator.
+# Aufruf:
+#   screenshot    -> Region interaktiv waehlen, dann Annotator
+#   screenshot -f -> ganzen Bildschirm (alle Monitore), dann Annotator
+#   screenshot -w -> fokussiertes Fenster, dann Annotator
+#   screenshot -c -> "draw on screen"-Modus (Malerei live ueber dem Bildschirm, Z = Freeze + Capture)
+set -euo pipefail
+
+export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
+export HYPRLAND_INSTANCE_SIGNATURE="${HYPRLAND_INSTANCE_SIGNATURE:-$(ls -t /run/user/$(id -u)/hypr/ 2>/dev/null | head -1)}"
+
+case "${1:-}" in
+    -f) exec noctalia msg screenshot-fullscreen all --annotate --copy-to-clipboard --save-to-file ;;
+    -w) exec noctalia msg screenshot-window        --annotate --copy-to-clipboard --save-to-file ;;
+    -c) exec noctalia msg annotate                 --freeze-screen ;;
+    *)  exec noctalia msg screenshot-region        --annotate --copy-to-clipboard --save-to-file ;;
+esac

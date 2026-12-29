@@ -1,0 +1,12 @@
+# CachyOS-specific zsh config, sourced from common/zsh/.zshrc before oh-my-zsh.
+
+# oh-my-zsh comes from the AUR package oh-my-zsh-git (not from ~/.oh-my-zsh)
+export ZSH="/usr/share/oh-my-zsh"
+# the system tree is read-only: custom themes/plugins live in the home directory
+export ZSH_CUSTOM="$HOME/.oh-my-zsh/custom"
+
+export PATH="$HOME/.local/bin:$PATH"
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
+export ANDROID_SDK_ROOT="$HOME/Android/sdk"
+export ANDROID_HOME="$HOME/Android/sdk"
+export CHROME_EXECUTABLE=/usr/bin/chromium

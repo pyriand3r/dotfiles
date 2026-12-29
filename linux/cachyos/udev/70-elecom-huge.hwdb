@@ -1,0 +1,3 @@
+# ELECOM HUGE Trackball: Fn2 (Scancode 0x90007, vorher BTN_BACK) wird Mittelklick
+evdev:input:b0003v056Ep010C*
+ KEYBOARD_KEY_90007=btn_middle

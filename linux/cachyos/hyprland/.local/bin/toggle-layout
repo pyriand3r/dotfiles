@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Toggle zwischen dwindle und master fuer den aktiven Workspace.
+set -euo pipefail
+
+ws=$(hyprctl activeworkspace -j | python3 -c 'import json,sys; print(json.load(sys.stdin)["id"])')
+cur=$(hyprctl activeworkspace -j | python3 -c 'import json,sys; print(json.load(sys.stdin)["tiledLayout"])')
+
+case "$cur" in
+    dwindle) next=master ;;
+    *)       next=dwindle ;;
+esac
+
+hyprctl eval "hl.workspace_rule({ workspace = \"$ws\", layout = \"$next\" })" >/dev/null
+echo "Workspace $ws: $cur -> $next"
