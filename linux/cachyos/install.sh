@@ -5,7 +5,7 @@ REPO="$(cd "$(dirname "$0")/../.." && pwd)"   # repo root (this script lives in 
 
 # yay ships with CachyOS and handles repo and AUR packages alike
 echo "Installing packages..."
-yay -S --needed stow zsh tmux neovim wl-clipboard brightnessctl playerctl hyprsunset noctalia oh-my-zsh-git
+yay -S --needed stow zsh ghostty zellij otf-monaspace neovim wl-clipboard brightnessctl playerctl hyprsunset noctalia oh-my-zsh-git
 
 # oh-my-zsh theme (the system oh-my-zsh tree is read-only, so it goes into ZSH_CUSTOM)
 THEME_DIR="$HOME/.oh-my-zsh/custom/themes"
@@ -24,7 +24,7 @@ sudo udevadm trigger
 # Config files via stow (each package mirrors the path relative to $HOME)
 echo "Planting Configuration Files..."
 mkdir -p ~/.config ~/.local/bin
-stow -d "$REPO/common" -t ~ nvim tmux zsh
+stow -d "$REPO/common" -t ~ ghostty nvim zellij zsh
 stow -d "$REPO/linux/cachyos" -t ~ zsh
 # these share directories with other files (~/.config/hypr, ~/.local/bin, ~/.scripts): link file by file
 stow --no-folding -d "$REPO/common" -t ~ scripts

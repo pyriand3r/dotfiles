@@ -8,7 +8,6 @@ Dotfiles verwaltet mit [GNU Stow](https://www.gnu.org/software/stow/). Jeder Pak
 common/     plattformunabhängig
   ghostty/    Ghostty-Konfiguration (-> ~/.config/ghostty)
   nvim/       Neovim (Kickstart), -> ~/.config/nvim
-  tmux/       .tmux.conf (oh-my-tmux) + .tmux.conf.local
   zsh/        .zshrc, lädt ~/.zshrc.platform und ~/.zshrc.local
   zellij/     Zellij-Konfiguration und Layouts (-> ~/.config/zellij), zellij-copy (-> ~/.local/bin)
   scripts/    ~/.scripts: Shell-Funktionen (shell/) und globale Git-Hooks (git-hooks/)
@@ -61,23 +60,13 @@ cd ~/projects/dotfiles
 linux/cachyos/install.sh
 ```
 
-Das Script installiert Pakete per `yay` (Repo und AUR, auf CachyOS vorinstalliert), klont das oh-my-zsh-Theme `catppuccin` nach `~/.oh-my-zsh/custom/themes`, legt die udev-Regel an, verlinkt `common/` (nvim, tmux, zsh, scripts) und `linux/cachyos/` (zsh, hyprland) per Stow und aktiviert die globalen Git-Hooks. Vorhandene Dateien wie `~/.zshrc` oder `~/.config/hypr/hyprland.lua` blockieren Stow und müssen vorher gesichert und entfernt werden.
+Das Script installiert Pakete per `yay` (Repo und AUR, auf CachyOS vorinstalliert), klont das oh-my-zsh-Theme `catppuccin` nach `~/.oh-my-zsh/custom/themes`, legt die udev-Regel an, verlinkt `common/` (ghostty, nvim, zellij, zsh, scripts) und `linux/cachyos/` (zsh, hyprland) per Stow und aktiviert die globalen Git-Hooks. Vorhandene Dateien wie `~/.zshrc` oder `~/.config/hypr/hyprland.lua` blockieren Stow und müssen vorher gesichert und entfernt werden.
 
 `todotxt-tui` ist für Linux nicht verlinkt, die Pfade in der Config zeigen auf `/Users/gkrebs`.
 
 `hyprland.lua` lädt die Noctalia-Konfiguration per `require("noctalia")` aus `noctalia.lua`. Die Datei liegt im Repo.
 
-## Linux: Ghostty und Zellij
-
-Nicht Teil von `linux/cachyos/install.sh`. Benötigt: `ghostty`, `zellij`, `stow`, die Schrift Monaspace Argon und für das Kopieren `wl-clipboard` (Wayland) bzw. `xclip`/`xsel` (X11).
-
-```bash
-# ~/.local/bin muss existieren, sonst verlinkt stow ganz ~/.local ins Repo
-mkdir -p ~/.config ~/.local/bin
-stow -d common -t ~ ghostty zellij
-```
-
-`zellij-copy` landet in `~/.local/bin`; die `.zshrc` aus `common/zsh` nimmt den Ordner in den `PATH` auf. Die `macos-*`-Optionen in der Ghostty-Konfiguration ignoriert Linux.
+Ghostty (mit der Schrift Monaspace Argon) und Zellij sind enthalten. Die `.zshrc` aus `common/zsh` nimmt `~/.local/bin` mit `zellij-copy` in den `PATH` auf. Die `macos-*`-Optionen in der Ghostty-Konfiguration ignoriert Linux.
 
 ## Lokale Konfiguration
 

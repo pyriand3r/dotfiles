@@ -28,7 +28,7 @@ hl.monitor({
 ---------------------
 
 -- Set programs that you use
-local terminal    = "warp-terminal"
+local terminal    = "ghostty"
 local fileManager = "dolphin"
 local menu        = "noctalia msg panel-toggle launcher"
 
@@ -277,7 +277,7 @@ hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + SHIFT + V", hl.dsp.exec_cmd("noctalia msg panel-toggle clipboard"))
 
 -- SUPER + C/V/X: Kopieren/Einfügen/Ausschneiden (Terminals brauchen CTRL+SHIFT)
-local terminalClasses = { ["dev.warp.Warp"] = true }
+local terminalClasses = { ["com.mitchellh.ghostty"] = true, ["dev.warp.Warp"] = true }
 local function clipboardBind(key, termMods)
     hl.bind(mainMod .. " + " .. key, function()
         local w = hl.get_active_window()
